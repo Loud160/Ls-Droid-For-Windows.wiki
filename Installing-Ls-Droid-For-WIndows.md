@@ -1,5 +1,4 @@
 ## InstallingLsDroid
-Where to Get Ls Droid for Windows
 There are several places you can download Ls Droid for Windows and there are also a couple of different versions of the program. Where and what version you install depends on the type of computer you have and how you plan to use Ls Droid for Windows.
 
 ## Ls Droid for Windows S-Mode(Currently unavailable)
