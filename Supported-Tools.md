@@ -1,8 +1,8 @@
 As of Ls Droid for Windows version 1.3.0.1 ONLY USB connections are currently supported.
 
 Ls Droid for Windows only support tools from OBDX Pro at this time. Currently Ls Droid for Windows supports....
-[OBDX Pro VT](https://obdxpro.com/product/obdx-pro-vt/)
 
+[OBDX Pro VT](https://obdxpro.com/product/obdx-pro-vt/)\\
 [OBDX Pro VC](https://obdxpro.com/product/obdx-pro-vc-obd2-diagnostics-and-tuning/)
 
 [OBDX Pro VX](https://obdxpro.com/product/obdx-pro-vx-obd2-diagnostics-and-tuning/)
