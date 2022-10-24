@@ -1,0 +1,9 @@
+## InstallingLsDroid
+Where to Get Ls Droid for Windows
+There are several places you can download Ls Droid for Windows and there are also a couple of different versions of the program. Where and what version you install depends on the type of computer you have and how you plan to use Ls Droid for Windows.
+
+## Ls Droid for Windows S-Mode(Currently unavailable)
+The main differences with this version of Ls Droid for Windows is that is is designed for PC's running in WIndows S-mode. If you are using Windows 10 or 11 in S-Mode then this is the only version of the program that will be compatible with your PC. When Windows is in S-mode is prevents installing or running any program that does not come from the Windows store. Unfortunately most of the time when a computer is in S-mode its because the PC has limited storage space on the hard drive and attempting to take Windows out of S-mode is not a very good idea in a lot of cases. You can download the S-mode compatible version of Ls Droid for Windows from the app store [HERE](http:).
+
+## Ls Droid for Windows Setup.exe
+This is the recommended version of Ls Droid for Windows. This version uses a guided setup program that is similar to a typical "installer". The Setup version is designed to check and install any of the necessary Windows framework that Ls Droid needs in order to work correctly. The Setup version also gives you the option to install Tuner Pro, automatically installs the necessary checksum files for Tuner Pro in the correct folders and places an assortment of XDF files in the Ls Droid directory. This version of Ls Droid for Windows has been designed to make getting everything setup as simple as possible. You can download the Ls Droid setup program from the Ls Droid website [HERE](https://ls-droid.com/) or it can also be downloaded from Github [HERE](https://ls-droid.com/).
